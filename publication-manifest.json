@@ -1,12 +1,12 @@
 {
-  "snapshotDate": "2026-11-13",
+  "snapshotDate": "2026-12-22",
   "schemaVersion": "1.0",
-  "catalogueRecords": 103,
+  "catalogueRecords": 133,
   "atlasPath": "atlas/FamilySim_Research_Atlas_v1.0.html",
-  "sourceHtmlSHA256": "4fb38c0b33c02710ece01f7be3b650262afa8dd013c3a159b04e0f2728e600fc",
-  "pdfFiles": 94,
+  "sourceHtmlSHA256": "09b99236199f4b52036c649152a2a3a062d5bde2b991219e46e47edc447f4f53",
+  "pdfFiles": 124,
   "officialWebArchives": 10,
-  "totalBytes": 485369419,
+  "totalBytes": 737667233,
   "files": [
     {
       "path": ".nojekyll",
@@ -15,8 +15,8 @@
     },
     {
       "path": "atlas/FamilySim_Research_Atlas_v1.0.html",
-      "bytes": 2275894,
-      "sha256": "4fb38c0b33c02710ece01f7be3b650262afa8dd013c3a159b04e0f2728e600fc"
+      "bytes": 2878723,
+      "sha256": "09b99236199f4b52036c649152a2a3a062d5bde2b991219e46e47edc447f4f53"
     },
     {
       "path": "docs/source_material/papers/[AAAI'22]【TEACh】对话指挥家务 - TEACh- Task-Driven Embodied Agents That Chat.pdf",
@@ -44,14 +44,34 @@
       "sha256": "a66f6a0f4c47311e6c02b131c0bd1fdd8b0ba526b8b12a2716e7f66630281b50"
     },
     {
+      "path": "docs/source_material/papers/[ACL Findings'26]【LifeSim】签到驱动生活事件 - LifeSim- Long-Horizon User Life Simulator for Personalized Assistant Evaluation.pdf",
+      "bytes": 5771497,
+      "sha256": "5f80e6ad71e532a3e3a4fa01d4a8230316b683fffb299bb92645c7606bde971c"
+    },
+    {
       "path": "docs/source_material/papers/[ACL Findings'26]【MTR-DuplexBench】多轮全双工评测 - MTR-DuplexBench- Towards a Comprehensive Evaluation of Multi-Round Conversations for Full-Duplex Speech Language Models.pdf",
       "bytes": 601038,
       "sha256": "ce32c1063c48005c2bf27cedef2ed7c6c1ec4cb01c5da0707daead4a9a9dd45d"
     },
     {
+      "path": "docs/source_material/papers/[ACL Findings'26]【ProMediate】多方谈判主动调解 - ProMediate- A Simulation Testbed for Evaluating Proactive Mediation in Multi-Party Negotiation.pdf",
+      "bytes": 3655975,
+      "sha256": "3254075b665460082b6b5b275813619ce473e016f8ea80593cc945c1fc9861d1"
+    },
+    {
       "path": "docs/source_material/papers/[ACL'26]【MultiTurn Behavior】线上购物点击 - Can LLM Agents Simulate Multi-Turn Human Behavior? Evidence from Real Online Customer Behavior Data.pdf",
       "bytes": 757374,
       "sha256": "47b0bb22d0125569392167f509907fc9d241f72e2e8dcc4da024634055a3bd7e"
+    },
+    {
+      "path": "docs/source_material/papers/[ACM MM'26]【ALIVE-World】购物与异步小组讨论 - From Vision to Interaction- Evaluating Dynamic Social Intelligence of VLM Agents in ALIVE-World.pdf",
+      "bytes": 4245955,
+      "sha256": "de120d2d2b5e8303024b9b954dbdb364a509f742695f05ab2f89dd13f34f9e1a"
+    },
+    {
+      "path": "docs/source_material/papers/[ACM TOG'26]【ProAct】主动触发与克制 - ProAct- Harnessing Streaming Motion Generation and Agentic Reasoning for Realtime Embodied Social Interaction.pdf",
+      "bytes": 4654458,
+      "sha256": "f37d08099149d9ca93558ea8729762eaa10055683818284574a0d21821ac6907"
     },
     {
       "path": "docs/source_material/papers/[AI'26]【MASS】定量模拟协议 - Multi-Agent Social Simulation- Protocolizing LLM-Driven Agent-Based Modeling as a Quantitative Research Method.pdf",
@@ -67,6 +87,11 @@
       "path": "docs/source_material/papers/[CHI'18]【ExtraSensory】野外自报行为 - ExtraSensory App- Data Collection In-the-Wild with Rich User Interface to Self-Report Behavior.pdf",
       "bytes": 1742062,
       "sha256": "4ba9e751824131784393e9a13cedf073c161716644f175a656c188c2df553357"
+    },
+    {
+      "path": "docs/source_material/papers/[CHI'27]【Jarvis】会议纠错与保持沉默 - Jarvis- A Proactive Speech Agent for Multi-Party Conversations.pdf",
+      "bytes": 3025806,
+      "sha256": "9ec853b07424b855cbecc00e39a7d01b755d5a60823137cde0f2707860974ea4"
     },
     {
       "path": "docs/source_material/papers/[CHiME Workshop'20]【CHiME-6 (CHiME-5 corrected)】多人语音校正 - CHiME-6 Challenge- Tackling Multispeaker Speech Recognition for Unsegmented Recordings.pdf",
@@ -149,6 +174,16 @@
       "sha256": "ef00521d9355d9ca938cda193551ba357086e4f753270f50668b2050125e5069"
     },
     {
+      "path": "docs/source_material/papers/[CoRL'26]【Social Humanoid】动捕驱动人机同步 - Social Humanoid- Socially Responsive Human-Humanoid Interaction.pdf",
+      "bytes": 14151468,
+      "sha256": "ca3cfe3e1d840cd43cd86b4179a05b84e3b506872cd0720633814123832fcc19"
+    },
+    {
+      "path": "docs/source_material/papers/[EACL Findings'27]【CapabilityBench】跨任务时钟与脚本住户 - CapabilityBench- A Persistent-Life Benchmark for Embodied Agent Capabilities.pdf",
+      "bytes": 3458443,
+      "sha256": "fbb110696d5a2623f57800335d318b949a1b9f3132ebc635515eb2a22e7fc687"
+    },
+    {
       "path": "docs/source_material/papers/[ECCV'16]【Charades】众包室内活动 - Hollywood in Homes- Crowdsourcing Data Collection for Activity Understanding.pdf",
       "bytes": 4798587,
       "sha256": "cddccfb29752044968faa389e03fdbba1f5232a5b9f5653ee43b8cfa60563399"
@@ -202,6 +237,11 @@
       "path": "docs/source_material/papers/[EMNLP'26]【Multi-Faceted Interactivity 】全双工交互对齐 - Multi-Faceted Interactivity Alignment in Full-Duplex Speech Models.pdf",
       "bytes": 1282234,
       "sha256": "e72333dd8c22b719a80340837257ace8b26663a6759604a8b185422e839fb636"
+    },
+    {
+      "path": "docs/source_material/papers/[EMNLP'26]【WorldLines】跨日项目与局部证据 - WorldLines- Benchmarking and Modeling Long-Horizon Stateful Embodied Agents.pdf",
+      "bytes": 6826225,
+      "sha256": "30df83292010a70cf4882651052ef20c93afc525594b1a50335be96d4650964d"
     },
     {
       "path": "docs/source_material/papers/[HRI'24]【Toward Family-Robot Interactions】家庭中心HRI - Toward Family-Robot Interactions- A Family-Centered Framework in HRI.pdf",
@@ -279,6 +319,11 @@
       "sha256": "31e56d297d3f033859a851feb92a4f04b2bcc8415ce398e3190b78121bc8fa2d"
     },
     {
+      "path": "docs/source_material/papers/[ICMI'26]【HARMONI】多人身份与档案记忆 - HARMONI- Multimodal Personalization of Multi-User Human-Robot Interactions with LLMs.pdf",
+      "bytes": 4979597,
+      "sha256": "4a7d412c73186d7c730b3f92a65672a463ed52e3934831a047f6d8b7afbb1e11"
+    },
+    {
       "path": "docs/source_material/papers/[ICML'23]【Go Beyond Imagination】世界模型探索 - Go Beyond Imagination- Maximizing Episodic Reachability with World Models.pdf",
       "bytes": 5468838,
       "sha256": "335fed887a4f9ce37281479c2b7e528f43f41837a5447a9d350bf4e8b686e5ce"
@@ -324,6 +369,11 @@
       "sha256": "7fd886aedaf54d3207e77de2d423bc524c0f7f83dfec3606d4aae32756bb178f"
     },
     {
+      "path": "docs/source_material/papers/[IMWUT'26]【1,000 Personas】周计划与个人打扰成本 - After Talking with 1,000 Personas- Learning Preference-Aligned Proactive Assistants from Large-Scale Simulated Persona Interactions.pdf",
+      "bytes": 9514187,
+      "sha256": "998940f3a65fb0e24c7037636cad70d4d2e10e4f5eec1d1b6a5dbaf62d8d596f"
+    },
+    {
       "path": "docs/source_material/papers/[Interspeech'18]【CHiME-5】家庭聚餐语音 - The Fifth 'CHiME' Speech Separation and Recognition Challenge- Dataset, Task and Baselines.pdf",
       "bytes": 178445,
       "sha256": "51f6e8d2067d41a460fb727e328b1144c6a366f99327288129196e5920974434"
@@ -354,9 +404,24 @@
       "sha256": "80b3d843baf3f4484f50b1f3d4a088b664ba4b48a0ab3051a4189d0efb97f480"
     },
     {
+      "path": "docs/source_material/papers/[NeurIPS MTI-LLM'25]【Sotopia-RL】话轮奖励与目标达成 - Sotopia-RL- Reward Design for Social Intelligence.pdf",
+      "bytes": 1975353,
+      "sha256": "ce0effb01f2e8a34e7fb04c97c36e8653db6bd06dcd6fbc21dec04b6ebc5be46"
+    },
+    {
       "path": "docs/source_material/papers/[NeurIPS'24]【LLMob】签到习惯与动机检索 - Large Language Models as Urban Residents- An LLM Agent Framework for Personal Mobility Generation.pdf",
       "bytes": 4371463,
       "sha256": "6eb0b5a95a2471af94ff6115bf20de72a9a5ef7a6d0c06c2900ce42b48058ce2"
+    },
+    {
+      "path": "docs/source_material/papers/[NeurIPS'25]【COOPERA】轮换住户与意图辨识 - COOPERA- Continual Open-Ended Human-Robot Assistance.pdf",
+      "bytes": 9758982,
+      "sha256": "4111d2a3be8489fb8ea56549202430763ba1bc1ebb607ee29d7d12b1bde11939"
+    },
+    {
+      "path": "docs/source_material/papers/[NeurIPS'26]【HomeFlow】智能家居终态验证 - HomeFlow- A Data Flywheel for Smart Home Agent Training with Verifiable Simulation.pdf",
+      "bytes": 18803309,
+      "sha256": "ca7c443b0fc8d4c1b997ee03b52865d1adf0cdc912bb9bf37b00558d5f528e16"
     },
     {
       "path": "docs/source_material/papers/[NeurIPS'26]【MultiTalk】多人双语语音 - MultiTalk- Scaling Full-Duplex Speech Models to Long, Multi-Party, Bilingual Conversation.pdf",
@@ -379,9 +444,24 @@
       "sha256": "d92d504c1e223e7c1d0d850ca86a2065a851296965fb69295e5c0f66a470a082"
     },
     {
+      "path": "docs/source_material/papers/[RO-MAN'26]【When May I Help You】双人密室主动提示 - When May I Help You? on the Effect of Proactivity on Group Human-Robot Collaboration.pdf",
+      "bytes": 6150252,
+      "sha256": "d2b4cde101c469ebb2b9dc75e297a1f8230bcb0f936042eeccf1cdd4428f6670"
+    },
+    {
+      "path": "docs/source_material/papers/[RSS'26]【SHREC】Jibo 社交失误诊断 - Social Human Robot Embodied Conversation (SHREC) Dataset- Benchmarking Foundational Models’ Social Reasoning.pdf",
+      "bytes": 2523755,
+      "sha256": "29b596ea487e842e3fd2731cdbf5b1d78aac5f392403b19face88b026e028551"
+    },
+    {
       "path": "docs/source_material/papers/[SICon'25]【Text Overlap (published version)】人类式文字重叠 - Text Overlap- An LLM with Human-like Conversational Behaviors.pdf",
       "bytes": 206812,
       "sha256": "40770e34be9ad592f34ac3c1f2f167f174343e98782d745670375811922f2c61"
+    },
+    {
+      "path": "docs/source_material/papers/[SIGDIAL'26]【Cozmo GRPO】真人逐轮情绪反馈 - Adaptive Emotion Management in Human-robot Dialogue using Online Group Relative Policy Optimization.pdf",
+      "bytes": 1985345,
+      "sha256": "4db4ca4fd5bbf45ff29d330532b56954512f549c30a0dc73054d5d4f67864009"
     },
     {
       "path": "docs/source_material/papers/[Scientific Data'26]【DynamicTHOR】日程驱动物体迁移 - DynamicTHOR- A Scalable Dataset of Human-Centric Dynamic Scenes for Embodied AI.pdf",
@@ -449,6 +529,16 @@
       "sha256": "82513420e1c66acf509141fe78597780ac0b1d862057a8e6c6c4db9ca1923b95"
     },
     {
+      "path": "docs/source_material/papers/[arXiv'26]【AIRIS】第一视角流式意图判断 - AIRIS- Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos.pdf",
+      "bytes": 4367193,
+      "sha256": "6e17b7c8c94afdd47b5da29785b7b340da03efcd391d39f874d7b1c6e83ab345"
+    },
+    {
+      "path": "docs/source_material/papers/[arXiv'26]【AffectiveVLA】接触意图门控 - AffectiveVLA- Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction.pdf",
+      "bytes": 11623583,
+      "sha256": "c976c2e86e48924698ef4c5f0ceb7e0c2298dc719cd07e6805edd4e5acec2f39"
+    },
+    {
       "path": "docs/source_material/papers/[arXiv'26]【Agentopia】长期生活学习 - Agentopia- Long-Term Life Simulation and Learning in Agent Societies.pdf",
       "bytes": 26286944,
       "sha256": "0356809ce523b79f3bb0c9478fddab9a6e59e35389886154a3f716ef27190173"
@@ -464,9 +554,49 @@
       "sha256": "125f7c66e2d7b1c6d7e60051abb4028ce5535cc03362d53c4f263c49c7ca265d"
     },
     {
+      "path": "docs/source_material/papers/[arXiv'26]【ELLSA-Bench】并行对话与物品交接 - ELLSA-Bench- Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction.pdf",
+      "bytes": 34077208,
+      "sha256": "8ff77020eb6746135b007a03555c0748d33798c14ce01be3acb3249168c9c439"
+    },
+    {
+      "path": "docs/source_material/papers/[arXiv'26]【Family Co-design】家庭成员共创机器人 - \"Not just the things that are good for one of us\"- How Modularity Can Support Shared Robot Co-design by Family Members.pdf",
+      "bytes": 9573727,
+      "sha256": "88a1163182f18508b486c373777a26d0cde190beeecf540e4cdc7ca62f956c1e"
+    },
+    {
+      "path": "docs/source_material/papers/[arXiv'26]【GroupAssistBench】真实群聊记忆冲突 - One Assistant, Many Memories- Benchmarking Real-World Group Assistance When Recall Is Not Enough.pdf",
+      "bytes": 1020165,
+      "sha256": "50c6ad12ea1fcd4af956dabca3f31a0081e13f867e708baa6eaec304917f8728"
+    },
+    {
+      "path": "docs/source_material/papers/[arXiv'26]【InterSocialBench】陪伴行为首选与拒绝 - InterSocialBench- Benchmarking Human and LLM Preferences for Companion-Robot Social Behavior.pdf",
+      "bytes": 2340515,
+      "sha256": "57f0bd621daaafaba780e8d0c51902e79cc02c16cd187e53e85ea6880ab71337"
+    },
+    {
+      "path": "docs/source_material/papers/[arXiv'26]【LUDIUS】六周家庭社交片段 - LUDIUS- A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions.pdf",
+      "bytes": 41426640,
+      "sha256": "1cd0c18d6c6ae8b0f0ba37023eaf87a15ecfed12000bb03c871744ce59222d47"
+    },
+    {
+      "path": "docs/source_material/papers/[arXiv'26]【LongToM】群聊可见范围与信念 - A World-modelling Account of Long-term Theory of Mind in Humans and Machines.pdf",
+      "bytes": 8618525,
+      "sha256": "e8a6d797a5afc00594236fa34412c48546f1fa0bca5a012aeb28068160a16a06"
+    },
+    {
       "path": "docs/source_material/papers/[arXiv'26]【OmniBehavior】快手数字轨迹 - Towards Real-world Human Behavior Simulation- Benchmarking Large Language Models on Long-horizon, Cross-scenario, Heterogeneous Behavior Traces.pdf",
       "bytes": 4232103,
       "sha256": "032b163e0b0f8ec8e48bc0fa8b87aedd05e914c65c836a3e3f2cf2a9fd6c6775"
+    },
+    {
+      "path": "docs/source_material/papers/[arXiv'26]【PITCH】多人群聊插话窗口 - When Should AI Chime In? Benchmarking Timely Contribution of Proactive Agents in Multi-Party Chat.pdf",
+      "bytes": 1306436,
+      "sha256": "5e43cd476901fc580b8d5fd5a512ab3620e75d43dbeba934c8efdc98d6c122f4"
+    },
+    {
+      "path": "docs/source_material/papers/[arXiv'26]【RobotEQ 3.0】图像情境个人偏好 - RobotEQ 3.0- Towards Personalized Social Proactive Intelligence in Embodied Agents.pdf",
+      "bytes": 28481991,
+      "sha256": "90ca661fce32b45c5c4471b8c6f742619ee2d719cacee2634c330a4ae9218edf"
     },
     {
       "path": "docs/source_material/papers/[arXiv'26]【S2-MAS】五亿家庭画像 - S$^2$-MAS- A Society-Scale Multi-Agent Simulation Framework with 500 Million Household Persona Agents.pdf",
@@ -484,9 +614,29 @@
       "sha256": "19999e37916ad63be4908c0d9553a4afb11951fc98e31ffce6bbb998fb5499ac"
     },
     {
+      "path": "docs/source_material/papers/[arXiv'26]【Social Harness】回访与策略回放 - Social Harness- Continual Self-Improvement for Robot Social Intelligence.pdf",
+      "bytes": 844161,
+      "sha256": "f343615f2355f91bd7735f91a7031ad1a94e8b49abc91f7f75227e56eca203ec"
+    },
+    {
+      "path": "docs/source_material/papers/[arXiv'26]【SocialCoAct】多人第一视角行动理解 - SocialCoAct- Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots.pdf",
+      "bytes": 1624649,
+      "sha256": "d2787fc1f0d5a52b88959d1decd31df7cce8b9332f9647f1c33e174b7292cd87"
+    },
+    {
+      "path": "docs/source_material/papers/[arXiv'26]【SocialRL】社交对话过程奖励 - SocialRL- Refining LLMs' Social Intelligence through Multi-turn Reinforcement Learning and Reward Design.pdf",
+      "bytes": 1322504,
+      "sha256": "8064be83a7a3b1c8c9a206684ae9b1733227f0d57ee2cb136e9c2d3d81e01533"
+    },
+    {
       "path": "docs/source_material/papers/[arXiv'26]【Speculative Agents】异步推测调用 - Speculative Interaction Agents- Building Real-Time Agents with Asynchronous I-O and Speculative Tool Calling.pdf",
       "bytes": 995922,
       "sha256": "4eb4630e4ebf44d95c238405fc624755524b9cac3a5b2e0eee8d9d2ec91752d9"
+    },
+    {
+      "path": "docs/source_material/papers/[arXiv'26]【TutelaBench】家庭养老照护遗漏 - TutelaBench- Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans.pdf",
+      "bytes": 2955871,
+      "sha256": "a4abac39816cb8ef9e379aafc384ec55770b84fb21144edc98f30368cd5686e5"
     },
     {
       "path": "docs/source_material/web/[Blog'25]【AutoGen v0.4】事件驱动运行时 - AutoGen v0.4- Reimagining the Foundation of Agentic AI for Scale, Extensibility, and Robustness.html",
@@ -540,8 +690,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 2275950,
-      "sha256": "14ecb9a40ced8c2e776010dfc92f1cad42cdd4052a4b959a9b9038af079f1c48"
+      "bytes": 2878779,
+      "sha256": "cae3bc63307590f569a8562c4fbd3dc5fa2098d93791b7792aa8a2e18775f172"
     },
     {
       "path": "reader/index.html",
@@ -550,8 +700,8 @@
     },
     {
       "path": "reader/papers.json",
-      "bytes": 40588,
-      "sha256": "a4d6dbf4e1e92a26e7b86689f9bce2fc476db9b76524cba61a549876fe810869"
+      "bytes": 53378,
+      "sha256": "3d1a3c26071578ce9678229a3a7801d981c2c62b6dafe84ff02d64de4ee717ec"
     },
     {
       "path": "reader/reader.css",
@@ -565,8 +715,8 @@
     },
     {
       "path": "references.bib",
-      "bytes": 51721,
-      "sha256": "76ddbce0fa037478b24117f52e8f6c8b3a4db58b965a89660ef7e7e3af8e2c88"
+      "bytes": 67312,
+      "sha256": "9ae71c46e3288fa2ebb9791304dbaccf76908e9b32a0b034a9ec87d8260bade7"
     },
     {
       "path": "vendor/pdfjs/LICENSE",

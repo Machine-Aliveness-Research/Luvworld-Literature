@@ -750,5 +750,245 @@
     "path": "docs/source_material/papers/[WWW'23]【SAND】连续需求流与事件跳变 - Learning to Simulate Daily Activities via Modeling Dynamic Human Needs.pdf",
     "sourceUrl": "https://doi.org/10.1145/3543507.3583276",
     "bytes": 1735855
+  },
+  {
+    "id": 104,
+    "title": "AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction",
+    "name": "AffectiveVLA",
+    "path": "docs/source_material/papers/[arXiv'26]【AffectiveVLA】接触意图门控 - AffectiveVLA- Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2611.07712",
+    "bytes": 11623583
+  },
+  {
+    "id": 105,
+    "title": "Social Humanoid: Socially Responsive Human-Humanoid Interaction",
+    "name": "Social Humanoid",
+    "path": "docs/source_material/papers/[CoRL'26]【Social Humanoid】动捕驱动人机同步 - Social Humanoid- Socially Responsive Human-Humanoid Interaction.pdf",
+    "sourceUrl": "https://openreview.net/forum?id=hf8X30fAtz",
+    "bytes": 14151468
+  },
+  {
+    "id": 106,
+    "title": "Adaptive Emotion Management in Human-robot Dialogue using Online Group Relative Policy Optimization",
+    "name": "Cozmo GRPO",
+    "path": "docs/source_material/papers/[SIGDIAL'26]【Cozmo GRPO】真人逐轮情绪反馈 - Adaptive Emotion Management in Human-robot Dialogue using Online Group Relative Policy Optimization.pdf",
+    "sourceUrl": "https://aclanthology.org/2026.sigdial-1.41/",
+    "bytes": 1985345
+  },
+  {
+    "id": 107,
+    "title": "LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions",
+    "name": "LUDIUS",
+    "path": "docs/source_material/papers/[arXiv'26]【LUDIUS】六周家庭社交片段 - LUDIUS- A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2611.34328",
+    "bytes": 41426640
+  },
+  {
+    "id": 108,
+    "title": "CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities",
+    "name": "CapabilityBench",
+    "path": "docs/source_material/papers/[EACL Findings'27]【CapabilityBench】跨任务时钟与脚本住户 - CapabilityBench- A Persistent-Life Benchmark for Embodied Agent Capabilities.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.23203",
+    "bytes": 3458443
+  },
+  {
+    "id": 109,
+    "title": "COOPERA: Continual Open-Ended Human-Robot Assistance",
+    "name": "COOPERA",
+    "path": "docs/source_material/papers/[NeurIPS'25]【COOPERA】轮换住户与意图辨识 - COOPERA- Continual Open-Ended Human-Robot Assistance.pdf",
+    "sourceUrl": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/310a08bed85c26941e47422f78714ad9-Abstract-Conference.html",
+    "bytes": 9758982
+  },
+  {
+    "id": 110,
+    "title": "LifeSim: Long-Horizon User Life Simulator for Personalized Assistant Evaluation",
+    "name": "LifeSim",
+    "path": "docs/source_material/papers/[ACL Findings'26]【LifeSim】签到驱动生活事件 - LifeSim- Long-Horizon User Life Simulator for Personalized Assistant Evaluation.pdf",
+    "sourceUrl": "https://aclanthology.org/2026.findings-acl.1022/",
+    "bytes": 5771497
+  },
+  {
+    "id": 111,
+    "title": "From Vision to Interaction: Evaluating Dynamic Social Intelligence of VLM Agents in ALIVE-World",
+    "name": "ALIVE-World",
+    "path": "docs/source_material/papers/[ACM MM'26]【ALIVE-World】购物与异步小组讨论 - From Vision to Interaction- Evaluating Dynamic Social Intelligence of VLM Agents in ALIVE-World.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2611.20956",
+    "bytes": 4245955
+  },
+  {
+    "id": 112,
+    "title": "WorldLines: Benchmarking and Modeling Long-Horizon Stateful Embodied Agents",
+    "name": "WorldLines",
+    "path": "docs/source_material/papers/[EMNLP'26]【WorldLines】跨日项目与局部证据 - WorldLines- Benchmarking and Modeling Long-Horizon Stateful Embodied Agents.pdf",
+    "sourceUrl": "https://aclanthology.org/2026.emnlp-main.1023/",
+    "bytes": 6826225
+  },
+  {
+    "id": 113,
+    "title": "InterSocialBench: Benchmarking Human and LLM Preferences for Companion-Robot Social Behavior",
+    "name": "InterSocialBench",
+    "path": "docs/source_material/papers/[arXiv'26]【InterSocialBench】陪伴行为首选与拒绝 - InterSocialBench- Benchmarking Human and LLM Preferences for Companion-Robot Social Behavior.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2609.15455",
+    "bytes": 2340515
+  },
+  {
+    "id": 114,
+    "title": "When Should AI Chime In? Benchmarking Timely Contribution of Proactive Agents in Multi-Party Chat",
+    "name": "PITCH",
+    "path": "docs/source_material/papers/[arXiv'26]【PITCH】多人群聊插话窗口 - When Should AI Chime In? Benchmarking Timely Contribution of Proactive Agents in Multi-Party Chat.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2610.25896",
+    "bytes": 1306436
+  },
+  {
+    "id": 115,
+    "title": "ProAct: Harnessing Streaming Motion Generation and Agentic Reasoning for Realtime Embodied Social Interaction",
+    "name": "ProAct",
+    "path": "docs/source_material/papers/[ACM TOG'26]【ProAct】主动触发与克制 - ProAct- Harnessing Streaming Motion Generation and Agentic Reasoning for Realtime Embodied Social Interaction.pdf",
+    "sourceUrl": "https://doi.org/10.1145/3842576",
+    "bytes": 4654458
+  },
+  {
+    "id": 116,
+    "title": "ProMediate: A Simulation Testbed for Evaluating Proactive Mediation in Multi-Party Negotiation",
+    "name": "ProMediate",
+    "path": "docs/source_material/papers/[ACL Findings'26]【ProMediate】多方谈判主动调解 - ProMediate- A Simulation Testbed for Evaluating Proactive Mediation in Multi-Party Negotiation.pdf",
+    "sourceUrl": "https://aclanthology.org/2026.findings-acl.1479/",
+    "bytes": 3655975
+  },
+  {
+    "id": 117,
+    "title": "SocialRL: Refining LLMs' Social Intelligence through Multi-turn Reinforcement Learning and Reward Design",
+    "name": "SocialRL",
+    "path": "docs/source_material/papers/[arXiv'26]【SocialRL】社交对话过程奖励 - SocialRL- Refining LLMs' Social Intelligence through Multi-turn Reinforcement Learning and Reward Design.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2609.09764",
+    "bytes": 1322504
+  },
+  {
+    "id": 118,
+    "title": "AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos",
+    "name": "AIRIS",
+    "path": "docs/source_material/papers/[arXiv'26]【AIRIS】第一视角流式意图判断 - AIRIS- Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2611.34347",
+    "bytes": 4367193
+  },
+  {
+    "id": 119,
+    "title": "A World-modelling Account of Long-term Theory of Mind in Humans and Machines",
+    "name": "LongToM",
+    "path": "docs/source_material/papers/[arXiv'26]【LongToM】群聊可见范围与信念 - A World-modelling Account of Long-term Theory of Mind in Humans and Machines.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.22006",
+    "bytes": 8618525
+  },
+  {
+    "id": 120,
+    "title": "TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans",
+    "name": "TutelaBench",
+    "path": "docs/source_material/papers/[arXiv'26]【TutelaBench】家庭养老照护遗漏 - TutelaBench- Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.10698",
+    "bytes": 2955871
+  },
+  {
+    "id": 121,
+    "title": "\"Not just the things that are good for one of us\": How Modularity Can Support Shared Robot Co-design by Family Members",
+    "name": "Family Co-design",
+    "path": "docs/source_material/papers/[arXiv'26]【Family Co-design】家庭成员共创机器人 - \"Not just the things that are good for one of us\"- How Modularity Can Support Shared Robot Co-design by Family Members.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.10293",
+    "bytes": 9573727
+  },
+  {
+    "id": 122,
+    "title": "Social Harness: Continual Self-Improvement for Robot Social Intelligence",
+    "name": "Social Harness",
+    "path": "docs/source_material/papers/[arXiv'26]【Social Harness】回访与策略回放 - Social Harness- Continual Self-Improvement for Robot Social Intelligence.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.08766",
+    "bytes": 844161
+  },
+  {
+    "id": 123,
+    "title": "ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction",
+    "name": "ELLSA-Bench",
+    "path": "docs/source_material/papers/[arXiv'26]【ELLSA-Bench】并行对话与物品交接 - ELLSA-Bench- Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2612.11226",
+    "bytes": 34077208
+  },
+  {
+    "id": 124,
+    "title": "Social Human Robot Embodied Conversation (SHREC) Dataset: Benchmarking Foundational Models’ Social Reasoning",
+    "name": "SHREC",
+    "path": "docs/source_material/papers/[RSS'26]【SHREC】Jibo 社交失误诊断 - Social Human Robot Embodied Conversation (SHREC) Dataset- Benchmarking Foundational Models’ Social Reasoning.pdf",
+    "sourceUrl": "https://roboticsproceedings.org/rss22/p113.html",
+    "bytes": 2523755
+  },
+  {
+    "id": 125,
+    "title": "One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough",
+    "name": "GroupAssistBench",
+    "path": "docs/source_material/papers/[arXiv'26]【GroupAssistBench】真实群聊记忆冲突 - One Assistant, Many Memories- Benchmarking Real-World Group Assistance When Recall Is Not Enough.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2611.04867",
+    "bytes": 1020165
+  },
+  {
+    "id": 126,
+    "title": "RobotEQ 3.0: Towards Personalized Social Proactive Intelligence in Embodied Agents",
+    "name": "RobotEQ 3.0",
+    "path": "docs/source_material/papers/[arXiv'26]【RobotEQ 3.0】图像情境个人偏好 - RobotEQ 3.0- Towards Personalized Social Proactive Intelligence in Embodied Agents.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2609.36618",
+    "bytes": 28481991
+  },
+  {
+    "id": 127,
+    "title": "HARMONI: Multimodal Personalization of Multi-User Human-Robot Interactions with LLMs",
+    "name": "HARMONI",
+    "path": "docs/source_material/papers/[ICMI'26]【HARMONI】多人身份与档案记忆 - HARMONI- Multimodal Personalization of Multi-User Human-Robot Interactions with LLMs.pdf",
+    "sourceUrl": "https://doi.org/10.1145/3776574.3831203",
+    "bytes": 4979597
+  },
+  {
+    "id": 128,
+    "title": "Jarvis: A Proactive Speech Agent for Multi-Party Conversations",
+    "name": "Jarvis",
+    "path": "docs/source_material/papers/[CHI'27]【Jarvis】会议纠错与保持沉默 - Jarvis- A Proactive Speech Agent for Multi-Party Conversations.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2610.07506",
+    "bytes": 3025806
+  },
+  {
+    "id": 129,
+    "title": "When May I Help You? on the Effect of Proactivity on Group Human-Robot Collaboration",
+    "name": "When May I Help You",
+    "path": "docs/source_material/papers/[RO-MAN'26]【When May I Help You】双人密室主动提示 - When May I Help You? on the Effect of Proactivity on Group Human-Robot Collaboration.pdf",
+    "sourceUrl": "https://doi.org/10.1109/RO-MAN72286.2026.11714748",
+    "bytes": 6150252
+  },
+  {
+    "id": 130,
+    "title": "After Talking with 1,000 Personas: Learning Preference-Aligned Proactive Assistants from Large-Scale Simulated Persona Interactions",
+    "name": "1,000 Personas",
+    "path": "docs/source_material/papers/[IMWUT'26]【1,000 Personas】周计划与个人打扰成本 - After Talking with 1,000 Personas- Learning Preference-Aligned Proactive Assistants from Large-Scale Simulated Persona Interactions.pdf",
+    "sourceUrl": "https://doi.org/10.1145/3831999",
+    "bytes": 9514187
+  },
+  {
+    "id": 131,
+    "title": "Sotopia-RL: Reward Design for Social Intelligence",
+    "name": "Sotopia-RL",
+    "path": "docs/source_material/papers/[NeurIPS MTI-LLM'25]【Sotopia-RL】话轮奖励与目标达成 - Sotopia-RL- Reward Design for Social Intelligence.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2508.03905",
+    "bytes": 1975353
+  },
+  {
+    "id": 132,
+    "title": "SocialCoAct: Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots",
+    "name": "SocialCoAct",
+    "path": "docs/source_material/papers/[arXiv'26]【SocialCoAct】多人第一视角行动理解 - SocialCoAct- Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2610.24559",
+    "bytes": 1624649
+  },
+  {
+    "id": 133,
+    "title": "HomeFlow: A Data Flywheel for Smart Home Agent Training with Verifiable Simulation",
+    "name": "HomeFlow",
+    "path": "docs/source_material/papers/[NeurIPS'26]【HomeFlow】智能家居终态验证 - HomeFlow- A Data Flywheel for Smart Home Agent Training with Verifiable Simulation.pdf",
+    "sourceUrl": "https://neurips.cc/virtual/2026/loc/sydney/poster/153647",
+    "bytes": 18803309
   }
 ]
