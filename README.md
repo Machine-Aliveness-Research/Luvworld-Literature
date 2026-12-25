@@ -1,6 +1,6 @@
 # FamilySim / LuvWorld Literature Atlas
 
-中英文文献库现有 133 条研究记录，含分类、原文场景与评测协议、BibTeX、论文关联、Benchmark 导航和 FamilySim baseline 适配分析。页面无需API key或后端。
+中英文文献库现有 134 条研究记录，含分类、原文场景与评测协议、BibTeX、论文关联、Benchmark 导航和 FamilySim baseline 适配分析。页面无需API key或后端。
 
 ## 在线阅读
 
@@ -8,11 +8,13 @@
 
 ## 评测参考
 
-[浏览 Benchmark](https://machine-aliveness-research.github.io/Luvworld-Literature/?v=20261222#benchmarks) 收录 58 项评测参考，按 7 个主题整理。可按评测尺度、证据来源和关键词筛选，展开卡片查看指标、数据来源和评判者。
+[浏览 Benchmark](https://machine-aliveness-research.github.io/Luvworld-Literature/?v=20261225#benchmarks) 收录 59 项评测参考，按 7 个主题整理。可按评测尺度、证据来源和关键词筛选，展开卡片查看指标、数据来源和评判者。
 
 - **粗粒度家庭生活**共 15 项，覆盖人口结构、时间分配、活动转换和轨迹保真。
-- **跨时段情境**共 9 项，检验角色能否记住过去，以及决策时能否获取相关信息。
+- **跨时段情境**共 10 项，检验角色能否记住过去，以及决策时能否获取相关信息。
 - **细粒度社交决策**共 34 项，覆盖何时开口与停止、拒绝与照护边界、多人协商和执行后果。
+
+2026 年 12 月 25 日新增 [PACT](https://arxiv.org/abs/2605.24350)。在 Benchmark 中搜索 PACT，可查看跨日协作中追问和直接行动的评测方法。
 
 2026 年 12 月 22 日新增 30 篇论文及对应原文。COOPERA、CapabilityBench 和 LifeSim 同时列入架构适配评估。请在统一实验条件下重测后再比较性能。
 

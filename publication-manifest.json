@@ -1,12 +1,12 @@
 {
-  "snapshotDate": "2026-12-22",
+  "snapshotDate": "2026-12-25",
   "schemaVersion": "1.0",
-  "catalogueRecords": 133,
+  "catalogueRecords": 134,
   "atlasPath": "atlas/FamilySim_Research_Atlas_v1.0.html",
-  "sourceHtmlSHA256": "09b99236199f4b52036c649152a2a3a062d5bde2b991219e46e47edc447f4f53",
-  "pdfFiles": 124,
+  "sourceHtmlSHA256": "b5e7a4b652da4c642a680c95331fa4472c07081e9ca13d9b581e6d0b1d43159e",
+  "pdfFiles": 125,
   "officialWebArchives": 10,
-  "totalBytes": 737667233,
+  "totalBytes": 756169142,
   "files": [
     {
       "path": ".nojekyll",
@@ -15,8 +15,8 @@
     },
     {
       "path": "atlas/FamilySim_Research_Atlas_v1.0.html",
-      "bytes": 2878723,
-      "sha256": "09b99236199f4b52036c649152a2a3a062d5bde2b991219e46e47edc447f4f53"
+      "bytes": 2907776,
+      "sha256": "b5e7a4b652da4c642a680c95331fa4472c07081e9ca13d9b581e6d0b1d43159e"
     },
     {
       "path": "docs/source_material/papers/[AAAI'22]【TEACh】对话指挥家务 - TEACh- Task-Driven Embodied Agents That Chat.pdf",
@@ -589,6 +589,11 @@
       "sha256": "032b163e0b0f8ec8e48bc0fa8b87aedd05e914c65c836a3e3f2cf2a9fd6c6775"
     },
     {
+      "path": "docs/source_material/papers/[arXiv'26]【PACT】跨日协作主动澄清 - PACT- Proactive Asking for Continual Task Assistance in Human-Robot Collaboration.pdf",
+      "bytes": 18442967,
+      "sha256": "448ed0a9dd326e4a66e90eea4a5e02954d9161d2fe99c660ea724606c1b63db9"
+    },
+    {
       "path": "docs/source_material/papers/[arXiv'26]【PITCH】多人群聊插话窗口 - When Should AI Chime In? Benchmarking Timely Contribution of Proactive Agents in Multi-Party Chat.pdf",
       "bytes": 1306436,
       "sha256": "5e43cd476901fc580b8d5fd5a512ab3620e75d43dbeba934c8efdc98d6c122f4"
@@ -690,8 +695,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 2878779,
-      "sha256": "cae3bc63307590f569a8562c4fbd3dc5fa2098d93791b7792aa8a2e18775f172"
+      "bytes": 2907832,
+      "sha256": "2a9dd978fb9c0e0571efea886495a775d5305089a85940c13a25e6bc0f89cbd5"
     },
     {
       "path": "reader/index.html",
@@ -700,8 +705,8 @@
     },
     {
       "path": "reader/papers.json",
-      "bytes": 53378,
-      "sha256": "3d1a3c26071578ce9678229a3a7801d981c2c62b6dafe84ff02d64de4ee717ec"
+      "bytes": 53771,
+      "sha256": "81665f1ac10664e44cb754f88461fd59fa5e9b5cc35058d8f717da4d3678377b"
     },
     {
       "path": "reader/reader.css",
@@ -715,8 +720,8 @@
     },
     {
       "path": "references.bib",
-      "bytes": 67312,
-      "sha256": "9ae71c46e3288fa2ebb9791304dbaccf76908e9b32a0b034a9ec87d8260bade7"
+      "bytes": 67755,
+      "sha256": "6915bd8d56de5b835c5166308bbe1a06fde7d0d0d79cda8c762031e3a7fc952f"
     },
     {
       "path": "vendor/pdfjs/LICENSE",

@@ -990,5 +990,13 @@
     "path": "docs/source_material/papers/[NeurIPS'26]【HomeFlow】智能家居终态验证 - HomeFlow- A Data Flywheel for Smart Home Agent Training with Verifiable Simulation.pdf",
     "sourceUrl": "https://neurips.cc/virtual/2026/loc/sydney/poster/153647",
     "bytes": 18803309
+  },
+  {
+    "id": 134,
+    "title": "PACT: Proactive Asking for Continual Task Assistance in Human-Robot Collaboration",
+    "name": "PACT",
+    "path": "docs/source_material/papers/[arXiv'26]【PACT】跨日协作主动澄清 - PACT- Proactive Asking for Continual Task Assistance in Human-Robot Collaboration.pdf",
+    "sourceUrl": "https://arxiv.org/abs/2605.24350",
+    "bytes": 18442967
   }
 ]
