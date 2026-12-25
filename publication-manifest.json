@@ -3,10 +3,10 @@
   "schemaVersion": "1.0",
   "catalogueRecords": 134,
   "atlasPath": "atlas/FamilySim_Research_Atlas_v1.0.html",
-  "sourceHtmlSHA256": "b5e7a4b652da4c642a680c95331fa4472c07081e9ca13d9b581e6d0b1d43159e",
+  "sourceHtmlSHA256": "d1b878c81be52f32fd98d2a4af7906b01deb4df38ac584228d74bd7b02d166f0",
   "pdfFiles": 125,
   "officialWebArchives": 10,
-  "totalBytes": 756169142,
+  "totalBytes": 756277178,
   "files": [
     {
       "path": ".nojekyll",
@@ -15,8 +15,8 @@
     },
     {
       "path": "atlas/FamilySim_Research_Atlas_v1.0.html",
-      "bytes": 2907776,
-      "sha256": "b5e7a4b652da4c642a680c95331fa4472c07081e9ca13d9b581e6d0b1d43159e"
+      "bytes": 2961794,
+      "sha256": "d1b878c81be52f32fd98d2a4af7906b01deb4df38ac584228d74bd7b02d166f0"
     },
     {
       "path": "docs/source_material/papers/[AAAI'22]【TEACh】对话指挥家务 - TEACh- Task-Driven Embodied Agents That Chat.pdf",
@@ -695,8 +695,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 2907832,
-      "sha256": "2a9dd978fb9c0e0571efea886495a775d5305089a85940c13a25e6bc0f89cbd5"
+      "bytes": 2961850,
+      "sha256": "2fc64de3fb66ca28a9a6cf85e97639ad2baf41532314c601e5ab5bbd4f795644"
     },
     {
       "path": "reader/index.html",
